@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this checker in research or a write-up, please cite it as below."
+type: software
+title: "can-ai-read-your-website"
+abstract: "See a website's home page the way ChatGPT, Claude and Perplexity do (no JavaScript): words in the HTML, AI crawlers in robots.txt, noindex, HTTPS, structured data and contact links. 11 checks, no dependencies."
+authors:
+  - name: "Fairhewn Web Design"
+    website: "https://fairhewn.com/"
+    city: "Dubai"
+    country: "AE"
+version: "1.0.0"
+date-released: "2026-12-04"
+url: "https://fairhewn.com/tools/can-chatgpt-read-your-website/"
+repository-code: "https://github.com/fairhewn/can-ai-read-your-website"
+license: "MIT"
+keywords:
+  - "AI search"
+  - "generative engine optimization"
+  - "ChatGPT"
+  - "crawler"
+  - "robots.txt"
+  - "JavaScript SEO"
+  - "structured data"
