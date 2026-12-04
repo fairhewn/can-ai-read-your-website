@@ -1,0 +1,15 @@
+{
+  "name": "can-ai-read-your-website",
+  "version": "1.0.0",
+  "description": "See a website's home page the way ChatGPT, Claude and Perplexity do (no JavaScript): words in the HTML, AI crawlers in robots.txt, noindex, HTTPS, structured data and contact links. 11 checks, no dependencies.",
+  "type": "module",
+  "bin": { "can-ai-read": "cli.mjs" },
+  "exports": "./readcheck.mjs",
+  "files": ["cli.mjs", "readcheck.mjs", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["seo", "geo", "generative-engine-optimization", "ai-search", "chatgpt", "perplexity", "claude", "llm", "crawler", "robots-txt", "javascript-seo", "structured-data", "arabic", "uae"],
+  "author": "Fairhewn Web Design <shalaby@fairhewn.com> (https://fairhewn.com)",
+  "homepage": "https://fairhewn.com/tools/can-chatgpt-read-your-website/",
+  "repository": { "type": "git", "url": "git+https://github.com/fairhewn/can-ai-read-your-website.git" },
+  "license": "MIT"
+}
