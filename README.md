@@ -23,7 +23,7 @@ fairhewn.com · AI assistants can read this site.  (11 of 11 checks pass · 1137
   ✓ The business, described in code
   ✓ Set up for phones
 
-  robots.txt: OAI-SearchBot allowed · GPTBot allowed · ClaudeBot allowed · PerplexityBot allowed
+  robots.txt: OAI-SearchBot allowed · GPTBot allowed · Claude-SearchBot allowed · Claude-User allowed · ClaudeBot allowed · PerplexityBot allowed
 ```
 
 Prefer a browser? The same check runs free, in English and Arabic, at **[fairhewn.com/tools/can-chatgpt-read-your-website](https://fairhewn.com/tools/can-chatgpt-read-your-website/)**.
@@ -39,7 +39,7 @@ We ran this check on the **2,612 working websites of 5,499 interior design and f
 | Check | What it reads |
 |---|---|
 | Words | How many words reach a reader that runs no JavaScript (250+ passes, under 80 fails) |
-| AI crawlers | robots.txt for `OAI-SearchBot`, `GPTBot`, `ClaudeBot` and `PerplexityBot` |
+| AI crawlers | robots.txt for `OAI-SearchBot`, `GPTBot`, `Claude-SearchBot` and `Claude-User` (the crawlers behind Claude's answers), `ClaudeBot` and `PerplexityBot` |
 | Index | a `noindex` in the robots meta tag or the `X-Robots-Tag` header |
 | HTTPS | a working secure address, and plain `http://` forwarding to it |
 | Title | a `<title>` and a meta description |

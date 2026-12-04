@@ -8,7 +8,9 @@
 // Made by Fairhewn Web Design (https://fairhewn.com), Dubai. MIT licence.
 
 export const UA = 'Mozilla/5.0 (compatible; FairhewnCheck/1.0; +https://fairhewn.com/tools/can-chatgpt-read-your-website/)';
-export const BOTS = ['OAI-SearchBot', 'GPTBot', 'ClaudeBot', 'PerplexityBot'];
+// Claude-SearchBot and Claude-User are the crawlers behind Claude's answers; ClaudeBot collects training data (Anthropic's
+// crawler docs; added Fri 4 Dec 2026)
+export const BOTS = ['OAI-SearchBot', 'GPTBot', 'Claude-SearchBot', 'Claude-User', 'ClaudeBot', 'PerplexityBot'];
 const MAX_BYTES = 2_500_000; // the study's limit; the live tool passes a smaller one (Cloudflare's CPU budget)
 
 /** A public website address from what someone typed, or an error code. No IPs, no local names, http(s) only. */
@@ -178,7 +180,7 @@ export function grade(r) {
   if (!r || !r.ok) return { checks: [], score: 0, of: 11 };
   const c = [
     ['words', r.words >= 250 ? 'pass' : r.words >= 80 ? 'warn' : 'fail'],
-    ['crawlers', r.bots['OAI-SearchBot'] === false ? 'fail' : (r.bots.ClaudeBot === false || r.bots.PerplexityBot === false) ? 'warn' : 'pass'],
+    ['crawlers', r.bots['OAI-SearchBot'] === false ? 'fail' : (r.bots['Claude-SearchBot'] === false || r.bots['Claude-User'] === false || r.bots.ClaudeBot === false || r.bots.PerplexityBot === false) ? 'warn' : 'pass'],
     ['index', r.noindex ? 'fail' : 'pass'],
     ['https', r.https && r.httpToHttps !== false ? 'pass' : r.https ? 'warn' : 'fail'],
     ['title', r.title && r.description ? 'pass' : r.title || r.description ? 'warn' : 'fail'],
